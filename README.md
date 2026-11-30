@@ -209,3 +209,9 @@ La sección incluye una imagen local reemplazable: `assets/caja-honor-familia.jp
 Se incorporó la sección después de Caja de Honor y antes de Nuestra esencia, respetando el orden del documento de contenidos. La bandera colombiana está construida como SVG dentro del HTML y tiene una animación CSS de ondeo; no depende de una imagen externa. La sección incluye el copy y los cuatro puntos de acompañamiento del documento oficial. El CTA apunta al formulario de contacto existente.
 
 La casa 3D de la Fase 8 conserva su animación automática y ya no incluye interacción de arrastre o giro manual.
+
+
+## Fases 11 y 12 — imágenes y contenido
+- Galería de Nuestra esencia: reemplaza las URLs de `essence-gallery-slide` en `index.html` por imágenes autorizadas de WIND.
+- Perfiles: agrega `assets/isabella.jpg`, `assets/dani.jpg` y `assets/maria-nancy.jpg`. Si una foto no existe, se conserva la inicial de cada perfil.
+- El contenido queda visible aunque JavaScript no cargue; las animaciones se activan al entrar en pantalla.

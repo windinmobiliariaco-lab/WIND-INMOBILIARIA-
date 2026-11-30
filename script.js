@@ -194,37 +194,32 @@
 
 (() => {
 
-  // Ficha de demostración del catálogo: no representa una conexión activa a CRM RED.
+  // Ficha local del catálogo temporal (sin conexión activa a CRM RED).
   const catalogModal = document.querySelector('#catalog-modal');
-  const catalogOpen = document.querySelector('#catalog-open-detail');
-  const catalogCloseItems = document.querySelectorAll('[data-close-catalog]');
-  const catalogSearchButton = document.querySelector('#catalog-search-button');
-
   const closeCatalogModal = () => {
     if (!catalogModal) return;
     catalogModal.hidden = true;
     document.body.classList.remove('modal-open');
   };
-  if (catalogOpen && catalogModal) {
-    catalogOpen.addEventListener('click', () => {
+  if (catalogModal) {
+    document.querySelectorAll('[data-open-catalog]').forEach(button => button.addEventListener('click', () => {
+      const setText = (selector, value) => {
+        const node = catalogModal.querySelector(selector);
+        if (node) node.textContent = value || '';
+      };
+      setText('#catalog-modal-title', button.dataset.title);
+      setText('#catalog-modal-price', button.dataset.price);
+      setText('#catalog-modal-location', button.dataset.location);
+      setText('#catalog-modal-specs', button.dataset.specs);
       catalogModal.hidden = false;
       document.body.classList.add('modal-open');
-      const closeButton = catalogModal.querySelector('.catalog-modal-close');
-      if (closeButton) closeButton.focus();
-    });
-    catalogCloseItems.forEach(item => item.addEventListener('click', closeCatalogModal));
+      catalogModal.querySelector('.catalog-modal-close')?.focus();
+    }));
+    catalogModal.querySelectorAll('[data-close-catalog]').forEach(button => button.addEventListener('click', closeCatalogModal));
     document.addEventListener('keydown', event => {
       if (event.key === 'Escape' && !catalogModal.hidden) closeCatalogModal();
     });
   }
-  if (catalogSearchButton) {
-    catalogSearchButton.addEventListener('click', () => {
-      const note = document.querySelector('.catalog-results-note');
-      if (note) note.textContent = 'Filtros de demostración · la búsqueda real se conectará al inventario CRM RED.';
-      document.querySelector('.catalog-results-head')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    });
-  }
-
 
   // Carrusel continuo: loop sin saltos, como un carrusel giratorio.
   const propertyTrack = document.querySelector('#catalog-property-track');
@@ -361,6 +356,54 @@
       supportSuccess.hidden = true;
       supportForm.hidden = false;
     });
+  }
+
+  // Galería automática de Nuestra esencia: mismo ritmo cinematográfico del hero.
+  const essenceSlides = Array.from(document.querySelectorAll('.essence-gallery-slide'));
+  const essenceCounter = document.querySelector('.essence-gallery-counter');
+  const essenceProgress = document.querySelector('.essence-gallery-progress');
+  if (essenceSlides.length) {
+    const showEssenceSlide = index => {
+      essenceSlides.forEach((slide, i) => slide.classList.toggle('is-active', i === index));
+      if (essenceCounter) essenceCounter.innerHTML = `${String(index + 1).padStart(2, '0')} <i>/ ${String(essenceSlides.length).padStart(2, '0')}</i>`;
+      if (essenceProgress) {
+        essenceProgress.classList.remove('is-running');
+        void essenceProgress.offsetWidth;
+        essenceProgress.classList.add('is-running');
+      }
+    };
+    if (reduceMotion.matches || essenceSlides.length === 1) {
+      showEssenceSlide(0);
+    } else {
+      let essenceActive = 0;
+      showEssenceSlide(essenceActive);
+      window.setInterval(() => {
+        essenceActive = (essenceActive + 1) % essenceSlides.length;
+        showEssenceSlide(essenceActive);
+      }, 6000);
+    }
+  }
+
+  // Si aún no se ha colocado una foto real del equipo, conserva el retrato tipográfico.
+  document.querySelectorAll('.team-photo').forEach(photo => {
+    photo.addEventListener('error', () => photo.classList.add('is-missing'), { once: true });
+  });
+
+  // Revelado al entrar en viewport para las fases 11 y 12.
+  const revealItems = document.querySelectorAll('[data-reveal]');
+  const reduceMotionReveal = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduceMotionReveal || !('IntersectionObserver' in window)) {
+    revealItems.forEach(item => item.classList.add('is-visible'));
+  } else {
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.14, rootMargin: '0px 0px -35px 0px' });
+    revealItems.forEach(item => revealObserver.observe(item));
   }
 
 })();
