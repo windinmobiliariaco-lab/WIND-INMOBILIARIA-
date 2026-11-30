@@ -1,0 +1,20 @@
+IMÁGENES DEL CATÁLOGO WIND
+
+Cada propiedad tiene un archivo de imagen reemplazable. Sustituye la imagen de ejemplo por tu fotografía y conserva exactamente el nombre del archivo:
+
+propiedad-01.jpg — Lote campestre en parcelación privada
+propiedad-02.jpg — Finca campestre con vista panorámica y tierra productiva
+propiedad-03.jpg — Edificio para inversión en El Jardín
+propiedad-04.jpg — Casa en Jamundí, vía Chipaya, Callejón de los Naranjos
+propiedad-05.jpg — Casa en Floralia de 2 pisos con 3 unidades independientes
+propiedad-06.jpg — Casa en Bonanza – Girasoles
+propiedad-07.jpg — Apartamento en El Limonar
+propiedad-08.jpg — Casa campestre en La Reforma
+propiedad-09.jpg — Casa o lote para inversión y proyecto inmobiliario
+propiedad-10.jpg — Casa campestre en el sector exclusivo de Pereira
+propiedad-11.jpg — Casa para inversión en el barrio 7 de Agosto
+
+Ubicación: carpeta assets/
+Formato recomendado: JPG o WebP, horizontal, proporción aproximada 3:2. Si usas otro formato, conserva la extensión .jpg o actualiza el src correspondiente en index.html.
+
+Las imágenes incluidas son marcadores visuales, no fotografías de los inmuebles.
