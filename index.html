@@ -159,12 +159,12 @@ body.is-mob .host.mob{display:block}
     </div>
   </div>
   <div style="position: relative; overflow: hidden; background: #0d1f3f">
-    <img decoding="async" src="img/testimonio-3.webp" alt="Entrega de llaves de Wind a un cliente" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%">
+    <img decoding="async" src="{{ t.img }}" alt="{{ t.alt }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: {{ t.pos }}">
     <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(0deg, rgba(6,16,41,.95) 0%, rgba(6,16,41,.55) 38%, rgba(6,16,41,0) 62%)"></div>
     <div style="position: absolute; left: 34px; right: 34px; bottom: 32px; color: #fff">
-      <p style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-style: italic; font-size: 24px; line-height: 1.38">“Junto a mi esposa vendimos nuestra segunda propiedad con Wind Inmobiliaria. La gestión fue rápida, segura y diligente. Somos clientes fieles y los recomendamos totalmente.”</p>
-      <p style="margin: 12px 0 0; font-size: 15px; font-weight: 800; letter-spacing: .06em; color: #ffb3ad">JORGE Y SU ESPOSA · VENDIERON CON WIND</p>
-      <div style="display: flex; align-items: center; gap: 8px; margin-top: 18px"><span style="width: 28px; height: 5px; border-radius: 5px; background: #fff"></span><span style="width: 12px; height: 5px; border-radius: 5px; background: rgba(255,255,255,.5)"></span><span style="width: 12px; height: 5px; border-radius: 5px; background: rgba(255,255,255,.5)"></span><span style="margin-left: 10px; font-size: 15px; color: rgba(255,255,255,.85)">1 / 3 historias</span></div>
+      <p style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-style: italic; font-size: 24px; line-height: 1.38">{{ t.q }}</p>
+      <p style="margin: 12px 0 0; font-size: 15px; font-weight: 800; letter-spacing: .06em; color: #ffb3ad">{{ t.c }}</p>
+      <div style="display: flex; align-items: center; gap: 8px; margin-top: 18px"><button type="button" aria-label="{{ d0.label }}" aria-pressed="{{ d0.cur }}" onClick="{{ d0.pick }}" style="{{ d0.style }}"></button><button type="button" aria-label="{{ d1.label }}" aria-pressed="{{ d1.cur }}" onClick="{{ d1.pick }}" style="{{ d1.style }}"></button><button type="button" aria-label="{{ d2.label }}" aria-pressed="{{ d2.cur }}" onClick="{{ d2.pick }}" style="{{ d2.style }}"></button><span style="margin-left: 10px; font-size: 15px; color: rgba(255,255,255,.85)">{{ n }} / 3 historias</span></div>
     </div>
   </div>
 </section>
@@ -181,13 +181,13 @@ body.is-mob .host.mob{display:block}
       <div style="display: flex; align-items: center; gap: 14px; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.14)"><span style="width: 42px; height: 42px; flex: none; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.22)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffb3ad" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/></svg></span><b style="width: 78px; flex: none; font-size: 32px; line-height: 1; font-weight: 800; letter-spacing: -0.03em">+10</b><span style="font-size: 17px; line-height: 1.35; color: rgba(255,255,255,.92)">Años de experiencia</span></div><div style="display: flex; align-items: center; gap: 14px; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.14)"><span style="width: 42px; height: 42px; flex: none; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.22)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffb3ad" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></span><b style="width: 78px; flex: none; font-size: 32px; line-height: 1; font-weight: 800; letter-spacing: -0.03em">+200</b><span style="font-size: 17px; line-height: 1.35; color: rgba(255,255,255,.92)">Propiedades gestionadas</span></div><div style="display: flex; align-items: center; gap: 14px; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.14)"><span style="width: 42px; height: 42px; flex: none; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.22)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffb3ad" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15 14.5c2.8 0 5 2.2 5 5"/></svg></span><b style="width: 78px; flex: none; font-size: 32px; line-height: 1; font-weight: 800; letter-spacing: -0.03em">+220</b><span style="font-size: 17px; line-height: 1.35; color: rgba(255,255,255,.92)">Asesores aliados en el país</span></div><div style="display: flex; align-items: center; gap: 14px; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.14)"><span style="width: 42px; height: 42px; flex: none; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.22)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffb3ad" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M5 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/></svg></span><b style="width: 78px; flex: none; font-size: 32px; line-height: 1; font-weight: 800; letter-spacing: -0.03em">3</b><span style="font-size: 17px; line-height: 1.35; color: rgba(255,255,255,.92)">Especialistas inmobiliarias</span></div><div style="display: flex; align-items: center; gap: 14px; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.14)"><span style="width: 42px; height: 42px; flex: none; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.22)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffb3ad" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><b style="width: 78px; flex: none; font-size: 32px; line-height: 1; font-weight: 800; letter-spacing: -0.03em">3</b><span style="font-size: 17px; line-height: 1.35; color: rgba(255,255,255,.92)">Ciudades: Cali, Medellín y Yumbo</span></div>
     </div>
   </section>
-  <section style="position: relative; height: 480px; overflow: hidden; background: #0d1f3f">
-    <img decoding="async" src="img/testimonio-3.webp" alt="Entrega de llaves de Wind a un cliente" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%">
+  <section onTouchStart="{{ sw.start }}" onTouchEnd="{{ sw.end }}" style="position: relative; height: 480px; overflow: hidden; background: #0d1f3f">
+    <img decoding="async" src="{{ t.img }}" alt="{{ t.alt }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: {{ t.pos }}">
     <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(0deg, rgba(6,16,41,.96) 0%, rgba(6,16,41,.6) 45%, rgba(6,16,41,0) 70%)"></div>
     <div style="position: absolute; left: 24px; right: 24px; bottom: 26px; color: #fff">
-      <p style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-style: italic; font-size: 20px; line-height: 1.38">“Junto a mi esposa vendimos nuestra segunda propiedad con Wind Inmobiliaria. La gestión fue rápida, segura y diligente. Somos clientes fieles y los recomendamos totalmente.”</p>
-      <p style="margin: 10px 0 0; font-size: 13px; font-weight: 800; letter-spacing: .06em; color: #ffb3ad">JORGE Y SU ESPOSA · VENDIERON CON WIND</p>
-      <div style="display: flex; align-items: center; gap: 8px; margin-top: 14px"><span style="width: 26px; height: 5px; border-radius: 5px; background: #fff"></span><span style="width: 12px; height: 5px; border-radius: 5px; background: rgba(255,255,255,.5)"></span><span style="width: 12px; height: 5px; border-radius: 5px; background: rgba(255,255,255,.5)"></span><span style="margin-left: 8px; font-size: 14px; color: rgba(255,255,255,.85)">Desliza · 1 / 3</span></div>
+      <p style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-style: italic; font-size: 20px; line-height: 1.38">{{ t.q }}</p>
+      <p style="margin: 10px 0 0; font-size: 13px; font-weight: 800; letter-spacing: .06em; color: #ffb3ad">{{ t.c }}</p>
+      <div style="display: flex; align-items: center; gap: 8px; margin-top: 14px"><button type="button" aria-label="{{ d0.label }}" aria-pressed="{{ d0.cur }}" onClick="{{ d0.pick }}" style="{{ d0.style }}"></button><button type="button" aria-label="{{ d1.label }}" aria-pressed="{{ d1.cur }}" onClick="{{ d1.pick }}" style="{{ d1.style }}"></button><button type="button" aria-label="{{ d2.label }}" aria-pressed="{{ d2.cur }}" onClick="{{ d2.pick }}" style="{{ d2.style }}"></button><span style="margin-left: 8px; font-size: 14px; color: rgba(255,255,255,.85)">Desliza · {{ n }} / 3</span></div>
     </div>
   </section>
 </div>
@@ -801,12 +801,50 @@ class Component extends DCLogic {
  ; return Component; })();
 window.__C[2] = (function(){ 
 class Component extends DCLogic {
-  renderVals() { return {}; }
+  constructor(props) {
+    super(props);
+    this.state = { i: 0 };
+    this.T = [
+      { img: 'img/testimonio-3.webp', alt: 'Entrega de llaves de Wind a Jorge y su esposa', pos: '50% 35%', q: '“Junto a mi esposa vendimos nuestra segunda propiedad con Wind Inmobiliaria. La gestión fue rápida, segura y diligente. Somos clientes fieles y los recomendamos totalmente.”', c: 'JORGE Y SU ESPOSA · VENDIERON CON WIND' },
+      { img: 'img/testimonio-1.webp', alt: 'Entrega de llaves de una casa en La Rivera con el equipo Wind', pos: '50% 40%', q: '“Estamos muy felices con nuestra nueva casa en el barrio La Rivera. Nos encantó la asesoría y el acompañamiento de Wind de principio a fin. ¡Gracias por ayudarnos a cumplir este sueño!”', c: 'FAMILIA EN LA RIVERA · COMPRARON CON WIND' },
+      { img: 'img/testimonio-2.webp', alt: 'Firma en notaría de una madre y sus hijas con el equipo Wind', pos: '50% 40%', q: '“Nos acompañaron en cada paso, revisaron todo antes de firmar y nunca hubo sorpresas. Hoy mis hijas y yo tenemos nuestro hogar y la tranquilidad de una compra segura.”', c: 'MAMÁ Y SUS HIJAS · COMPRARON CON WIND' }
+    ];
+    this.go = n => { this.setState({ i: (n + 3) % 3 }); this.arm(); };
+    this.arm = () => { clearInterval(this.tm); this.tm = setInterval(() => this.setState({ i: (this.state.i + 1) % 3 }), 7000); };
+    this.arm();
+    this.x0 = null;
+  }
+  renderVals() {
+    const i = this.state.i, t = this.T[i];
+    const dot = k => ({ pick: () => this.go(k), style: 'width: ' + (k === i ? 28 : 12) + 'px; height: 5px; padding: 0; border: 0; border-radius: 5px; cursor: pointer; transition: width .3s ease; background: ' + (k === i ? '#fff' : 'rgba(255,255,255,.5)'), label: 'Ver historia ' + (k + 1), cur: k === i ? 'true' : 'false' });
+    return { t: t, n: i + 1, d0: dot(0), d1: dot(1), d2: dot(2),
+      prev: () => this.go(i - 1), next: () => this.go(i + 1),
+      sw: { start: e => { this.x0 = e.touches[0].clientX; }, end: e => { if (this.x0 == null) return; const dx = e.changedTouches[0].clientX - this.x0; this.x0 = null; if (Math.abs(dx) > 40) this.go(i + (dx < 0 ? 1 : -1)); } } };
+  }
 }
  ; return Component; })();
 window.__C[3] = (function(){ 
 class Component extends DCLogic {
-  renderVals() { return {}; }
+  constructor(props) {
+    super(props);
+    this.state = { i: 0 };
+    this.T = [
+      { img: 'img/testimonio-3.webp', alt: 'Entrega de llaves de Wind a Jorge y su esposa', pos: '50% 35%', q: '“Junto a mi esposa vendimos nuestra segunda propiedad con Wind Inmobiliaria. La gestión fue rápida, segura y diligente. Somos clientes fieles y los recomendamos totalmente.”', c: 'JORGE Y SU ESPOSA · VENDIERON CON WIND' },
+      { img: 'img/testimonio-1.webp', alt: 'Entrega de llaves de una casa en La Rivera con el equipo Wind', pos: '50% 40%', q: '“Estamos muy felices con nuestra nueva casa en el barrio La Rivera. Nos encantó la asesoría y el acompañamiento de Wind de principio a fin. ¡Gracias por ayudarnos a cumplir este sueño!”', c: 'FAMILIA EN LA RIVERA · COMPRARON CON WIND' },
+      { img: 'img/testimonio-2.webp', alt: 'Firma en notaría de una madre y sus hijas con el equipo Wind', pos: '50% 40%', q: '“Nos acompañaron en cada paso, revisaron todo antes de firmar y nunca hubo sorpresas. Hoy mis hijas y yo tenemos nuestro hogar y la tranquilidad de una compra segura.”', c: 'MAMÁ Y SUS HIJAS · COMPRARON CON WIND' }
+    ];
+    this.go = n => { this.setState({ i: (n + 3) % 3 }); this.arm(); };
+    this.arm = () => { clearInterval(this.tm); this.tm = setInterval(() => this.setState({ i: (this.state.i + 1) % 3 }), 7000); };
+    this.arm();
+    this.x0 = null;
+  }
+  renderVals() {
+    const i = this.state.i, t = this.T[i];
+    const dot = k => ({ pick: () => this.go(k), style: 'width: ' + (k === i ? 26 : 12) + 'px; height: 5px; padding: 0; border: 0; border-radius: 5px; cursor: pointer; transition: width .3s ease; background: ' + (k === i ? '#fff' : 'rgba(255,255,255,.5)'), label: 'Ver historia ' + (k + 1), cur: k === i ? 'true' : 'false' });
+    return { t: t, n: i + 1, d0: dot(0), d1: dot(1), d2: dot(2),
+      prev: () => this.go(i - 1), next: () => this.go(i + 1),
+      sw: { start: e => { this.x0 = e.touches[0].clientX; }, end: e => { if (this.x0 == null) return; const dx = e.changedTouches[0].clientX - this.x0; this.x0 = null; if (Math.abs(dx) > 40) this.go(i + (dx < 0 ? 1 : -1)); } } };
+  }
 }
  ; return Component; })();
 window.__C[4] = (function(){ 
